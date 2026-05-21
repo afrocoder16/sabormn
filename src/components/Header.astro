@@ -1,0 +1,70 @@
+---
+interface Props {
+  currentPage?: 'home' | 'menu' | 'about' | 'contact';
+}
+const { currentPage = 'home' } = Astro.props;
+---
+
+<header class="site-header">
+  <div class="site-header__bar">
+    <a class="brand" href="/">
+      <span class="brand__mark">SABOR</span>
+      <span class="brand__sub">latin kitchen</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary" id="site-nav">
+      <a href="/" aria-current={currentPage === 'home' ? 'page' : undefined}>Home</a>
+      <a href="/menu" aria-current={currentPage === 'menu' ? 'page' : undefined}>Menu</a>
+      <a href="/about" aria-current={currentPage === 'about' ? 'page' : undefined}>About</a>
+      <a href="/contact" aria-current={currentPage === 'contact' ? 'page' : undefined}>Visit</a>
+    </nav>
+    <div class="header-cta">
+      <span class="status-badge" data-status-badge>
+        <span class="status-badge__dot" aria-hidden="true"></span>
+        <span class="status-badge__text">Checking hours…</span>
+      </span>
+      <a class="btn btn--primary btn--small" href="/menu">Order Online</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile nav drawer -->
+<div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+  <nav aria-label="Mobile navigation">
+    <a href="/" aria-current={currentPage === 'home' ? 'page' : undefined}>Home</a>
+    <a href="/menu" aria-current={currentPage === 'menu' ? 'page' : undefined}>Menu</a>
+    <a href="/about" aria-current={currentPage === 'about' ? 'page' : undefined}>About</a>
+    <a href="/contact" aria-current={currentPage === 'contact' ? 'page' : undefined}>Visit</a>
+    <a href="tel:+15077060201" class="mobile-nav__call">Call (507) 706-0201</a>
+  </nav>
+</div>
+<div class="mobile-nav-overlay" id="mobile-nav-overlay"></div>
+
+<script>
+  const toggle = document.getElementById('nav-toggle')!;
+  const nav    = document.getElementById('mobile-nav')!;
+  const overlay = document.getElementById('mobile-nav-overlay')!;
+
+  function open() {
+    nav.classList.add('is-open');
+    overlay.classList.add('is-visible');
+    toggle.setAttribute('aria-expanded', 'true');
+    nav.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+  }
+  function close() {
+    nav.classList.remove('is-open');
+    overlay.classList.remove('is-visible');
+    toggle.setAttribute('aria-expanded', 'false');
+    nav.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+  }
+
+  toggle.addEventListener('click', () => {
+    nav.classList.contains('is-open') ? close() : open();
+  });
+  overlay.addEventListener('click', close);
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', close));
+</script>

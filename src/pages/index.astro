@@ -1,0 +1,403 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout>
+  <Header currentPage="home" />
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero__blob hero__blob--marigold"></div>
+    <div class="hero__blob hero__blob--teal"></div>
+
+    <div class="hero__inner">
+      <div class="hero__copy">
+        <span class="hero__eyebrow">Mexican &amp; Guatemalan kitchen · Marshall, MN</span>
+        <h1 class="hero__title">
+          <span class="sabor-mark" aria-label="Sabor">
+            <span>S</span><span>A</span><span>B</span><span>O</span><span>R</span>
+          </span>
+          <em>means flavor</em>
+        </h1>
+        <p class="hero__lede">
+          Hand-pressed tortillas, slow-braised birria, and pupusas at the top of the stairs on Main Street.
+          Step in for a hot plate or call ahead — we'll have it ready.
+        </p>
+        <div class="hero__ctas">
+          <a class="btn btn--primary" href="/menu">View the menu →</a>
+          <a class="btn btn--ghost" href="tel:+15077060201">Call (507) 706-0201</a>
+        </div>
+      </div>
+
+      <div class="hero__visual" aria-label="A taco that tilts and drips as you scroll">
+        <img class="hero-taco" src="/images/taco-hero-removebg-preview.png" alt="Sabor quesabirria taco" role="presentation" />
+        <span class="hero-drip hero-drip--a" aria-hidden="true"></span>
+        <span class="hero-drip hero-drip--b" aria-hidden="true"></span>
+        <span class="hero-drip hero-drip--c" aria-hidden="true"></span>
+        <div class="steam" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
+
+    <span class="hero__scroll-hint">scroll &nbsp;·&nbsp; watch the taco</span>
+  </section>
+
+  <!-- Marquee -->
+  <section class="marquee marquee--tilt" aria-hidden="true">
+    <div class="marquee__track">
+      <span class="marquee__item">Quesabirria</span>
+      <span class="marquee__item"><em>horchata</em></span>
+      <span class="marquee__item">California Burrito</span>
+      <span class="marquee__item">Pupusas</span>
+      <span class="marquee__item"><em>tamales</em></span>
+      <span class="marquee__item">Carne Asada</span>
+      <span class="marquee__item">Al Pastor</span>
+      <span class="marquee__item"><em>chips &amp; guac</em></span>
+      <span class="marquee__item">Quesabirria</span>
+      <span class="marquee__item"><em>horchata</em></span>
+      <span class="marquee__item">California Burrito</span>
+      <span class="marquee__item">Pupusas</span>
+      <span class="marquee__item"><em>tamales</em></span>
+      <span class="marquee__item">Carne Asada</span>
+      <span class="marquee__item">Al Pastor</span>
+      <span class="marquee__item"><em>chips &amp; guac</em></span>
+    </div>
+  </section>
+
+  <!-- Definition card -->
+  <section class="def-card" aria-label="What Sabor means">
+    <div class="def-card__inner">
+      <div class="def-card__word">
+        SA·BOR
+        <small>/sah-BOHR/ · spanish</small>
+      </div>
+      <div class="def-card__def">
+        <em>noun.</em> flavor — the whole job description.
+      </div>
+    </div>
+  </section>
+
+  <!-- Signature dishes -->
+  <section class="section" aria-label="Signature dishes">
+    <div class="wrap watermark" data-watermark="Sabor">
+      <div class="section-head">
+        <span class="eyebrow">Crowd favorites</span>
+        <h2>What people drive in for.</h2>
+      </div>
+      <div class="dishes">
+
+        <article class="dish-card">
+          <div class="dish-card__photo">
+            <img src="/images/menu/Quesabirria Tacos.png" alt="Quesabirria Tacos" loading="lazy" />
+          </div>
+          <div class="dish-card__body">
+            <div class="dish-card__name">Quesabirria Tacos</div>
+            <p class="dish-card__desc">Slow-braised beef, melted Oaxaca, crisped on the plancha. Served with consommé for dipping.</p>
+            <div class="dish-card__foot">
+              <span class="dish-card__price">$13.99</span>
+              <span class="dish-card__tag dish-card__tag--hot">House signature</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish-card">
+          <div class="dish-card__photo">
+            <img src="/images/menu/California Burrito.png" alt="California Burrito" loading="lazy" />
+          </div>
+          <div class="dish-card__body">
+            <div class="dish-card__name">California Burrito</div>
+            <p class="dish-card__desc">Carne asada, fries inside, cheese, sour cream, pico. The one that ruins all other burritos.</p>
+            <div class="dish-card__foot">
+              <span class="dish-card__price">$13.50</span>
+              <span class="dish-card__tag">Carne asada</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish-card">
+          <div class="dish-card__photo">
+            <img src="/images/menu/Sabor Pupusa.png" alt="Sabor Pupusa Plate" loading="lazy" />
+          </div>
+          <div class="dish-card__body">
+            <div class="dish-card__name">Sabor Pupusa Plate</div>
+            <p class="dish-card__desc">Two pillowy pupusas, curtido and salsa roja on the side. The Guatemalan in our Latin Kitchen.</p>
+            <div class="dish-card__foot">
+              <span class="dish-card__price">$11.00</span>
+              <span class="dish-card__tag">Guatemalan</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish-card">
+          <div class="dish-card__photo">
+            <div class="photo-slot">Horchata</div>
+          </div>
+          <div class="dish-card__body">
+            <div class="dish-card__name">Horchata</div>
+            <p class="dish-card__desc">Cinnamon-cream rice drink, made fresh daily. Customers will tell you about it before the food arrives.</p>
+            <div class="dish-card__foot">
+              <span class="dish-card__price">$3.50</span>
+              <span class="dish-card__tag">Worth the trip</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Up the stairs story -->
+  <section class="section" style="background: var(--bg-alt);">
+    <div class="wrap">
+      <div class="story">
+        <div class="story__visual">
+          <img src="/images/sabor.png" alt="The entrance to Sabor Latin Kitchen" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
+          <div class="stamp stamp--floating" aria-label="Marshall's best-kept secret">
+            <span class="stamp__top">★ Marshall ★</span>
+            <span class="stamp__main">BEST KEPT</span>
+            <span class="stamp__sub">secret</span>
+          </div>
+        </div>
+        <div class="story__copy">
+          <span class="script">Look up.</span>
+          <h2>The spot at the top of the stairs.</h2>
+          <p>If you're new to Marshall, you'll walk right past us. Look for the black awning on the American Legion building and the door with our name on it. Climb the stairs — there's a warm room waiting up there.</p>
+          <p>Inside, it's wood-beamed ceilings, our SABOR letter wall, and a hand-lettered "let's eat" sign over the counter. We do dine-in, takeout, and big-batch catering. No delivery (for now).</p>
+          <div class="fact-grid">
+            <div class="fact">
+              <div class="fact__label">Address</div>
+              <div class="fact__value">412 W Main St<small>Marshall, MN 56258</small></div>
+            </div>
+            <div class="fact">
+              <div class="fact__label">Today</div>
+              <div class="fact__value" data-today-fact>11am – 7pm<small>Sunday closed</small></div>
+            </div>
+            <div class="fact">
+              <div class="fact__label">Parking</div>
+              <div class="fact__value">Back lot<small>Street parking on Main</small></div>
+            </div>
+            <div class="fact">
+              <div class="fact__label">Phone</div>
+              <div class="fact__value">
+                <a href="tel:+15077060201" style="color:inherit;border-bottom:1px solid var(--accent);">507-706-0201</a>
+                <small>Call to order ahead</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Holiday tamales -->
+  <section class="tamales">
+    <div class="tamales__inner">
+      <div>
+        <span class="eyebrow" style="color: var(--color-marigold);">Annual tradition · Pre-order</span>
+        <h2>Holiday <em>Tamales</em>.</h2>
+        <p class="tamales__lead">Three styles, all made to order. Pre-order &amp; prepay during the Christmas (12/15–12/22) and New Year's (12/15–12/29) windows. Once they sell out, that's it until next year.</p>
+        <a class="btn btn--marigold" href="/contact#tamales">Pre-order tamales →</a>
+      </div>
+
+      <div class="tamale-toggle" id="tamaleToggle">
+        <div class="tamale-toggle__stage">
+
+          <!-- Panel 1: tamale list (default) -->
+          <div class="tamale-toggle__panel is-active" id="tamalePanel1"
+               role="region" aria-label="Holiday tamale menu" aria-hidden="false">
+            <ul class="tamale-list">
+              <li class="tamale-row">
+                <span class="tamale-row__chip" data-color="green"></span>
+                <div>
+                  <span class="tamale-row__name">Green Chile · Chicken</span>
+                  <span class="tamale-row__sub">Mexican style</span>
+                </div>
+                <span class="tamale-row__price">$3.00</span>
+              </li>
+              <li class="tamale-row">
+                <span class="tamale-row__chip" data-color="red"></span>
+                <div>
+                  <span class="tamale-row__name">Red Chile · Pork</span>
+                  <span class="tamale-row__sub">Mexican style</span>
+                </div>
+                <span class="tamale-row__price">$3.00</span>
+              </li>
+              <li class="tamale-row">
+                <span class="tamale-row__chip" data-color="purple"></span>
+                <div>
+                  <span class="tamale-row__name">Traditional Guatemalan</span>
+                  <span class="tamale-row__sub">Banana leaf · recado rojo</span>
+                </div>
+                <span class="tamale-row__price">$3.50</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Panel 2: promo photo (hidden by default) -->
+          <!-- Replace the photo-slot div with <img src="/images/tamales-promo.jpg" ... class="tamale-toggle__img"> when photo is ready -->
+          <div class="tamale-toggle__panel" id="tamalePanel2"
+               role="region" aria-label="Holiday tamales photo" aria-hidden="true">
+            <div class="photo-slot tamale-toggle__img" data-tone="dark">Holiday tamales photo</div>
+          </div>
+
+        </div>
+
+        <button class="tamale-toggle__btn btn btn--small" id="tamaleToggleBtn"
+                aria-controls="tamalePanel1 tamalePanel2" type="button">
+          Next &rarr;
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="section reviews-band">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">4.8★ · 155 reviews</span>
+        <h2>Marshall's best-kept secret.</h2>
+      </div>
+    </div>
+
+    <!-- Full-bleed carousel — no wrap constraint -->
+    <div class="reviews-carousel" aria-label="Customer reviews">
+      <div class="reviews-track">
+
+        <!-- Set A -->
+        <article class="review">
+          <div class="review__stars">★ ★ ★ ★ ★</div>
+          <p class="review__quote">"What a lovely taqueria! The design is so hip, warm &amp; modern. We're in town from Chicago for a wedding — FAVORITE restaurant by far!"</p>
+          <div class="review__attr"><span class="review__name">Mayda &amp; ChipSki</span><span class="review__source">Google · 5 ★</span></div>
+        </article>
+        <article class="review">
+          <div class="review__stars">★ ★ ★ ★ ★</div>
+          <p class="review__quote">"Secret little Latin cuisine restaurant hidden at the top of the stairs. The carne asada was out of this world. It will be hard to eat anywhere else when in Marshall."</p>
+          <div class="review__attr"><span class="review__name">Local visitor</span><span class="review__source">Restaurant Guru</span></div>
+        </article>
+        <article class="review">
+          <div class="review__stars">★ ★ ★ ★ ★</div>
+          <p class="review__quote">"I need Sabor at least once a week. Friendly staff, incredibly tasty menu. If you have not visited Sabor you NEED to!"</p>
+          <div class="review__attr"><span class="review__name">Regular</span><span class="review__source">Restaurantji</span></div>
+        </article>
+        <article class="review">
+          <div class="review__stars">★ ★ ★ ★ ★</div>
+          <p class="review__quote">"Incredible food — the quesabirria tacos are worth every penny. The consommé for dipping puts it over the top. Marshall is lucky to have this place."</p>
+          <div class="review__attr"><span class="review__name">Jake T.</span><span class="review__source">Google · 5 ★</span></div>
+        </article>
+        <article class="review">
+          <div class="review__stars">★ ★ ★ ★ ★</div>
+          <p class="review__quote">"Even the refried beans stand on their own here. Everything is fresh, made with care. You can taste the difference from other places."</p>
+          <div class="review__attr"><span class="review__name">Anna M.</span><span class="review__source">Yelp · 5 ★</span></div>
+        </article>
+        <article class="review">
+          <div class="review__stars">★ ★ ★ ★ ★</div>
+          <p class="review__quote">"Carne asada nachos come in a generous size — we shared them with a table of four. Chips were fried to order. Absolutely coming back."</p>
+          <div class="review__attr"><span class="review__name">The Hendersons</span><span class="review__source">Google · 5 ★</span></div>
+        </article>
+        <article class="review">
+          <div class="review__stars">★ ★ ★ ★ ★</div>
+          <p class="review__quote">"The horchata is unlike anything I've had in Minnesota. Creamy, perfectly spiced, and they make it fresh every day. It's worth the drive alone."</p>
+          <div class="review__attr"><span class="review__name">Maria R.</span><span class="review__source">Restaurant Guru</span></div>
+        </article>
+
+        <!-- Set B — duplicate for seamless loop -->
+        <article class="review" aria-hidden="true">
+          <div class="review__stars">★ ★ ★ ★ ★</div>
+          <p class="review__quote">"What a lovely taqueria! The design is so hip, warm &amp; modern. We're in town from Chicago for a wedding — FAVORITE restaurant by far!"</p>
+          <div class="review__attr"><span class="review__name">Mayda &amp; ChipSki</span><span class="review__source">Google · 5 ★</span></div>
+        </article>
+        <article class="review" aria-hidden="true">
+          <div class="review__stars">★ ★ ★ ★ ★</div>
+          <p class="review__quote">"Secret little Latin cuisine restaurant hidden at the top of the stairs. The carne asada was out of this world. It will be hard to eat anywhere else when in Marshall."</p>
+          <div class="review__attr"><span class="review__name">Local visitor</span><span class="review__source">Restaurant Guru</span></div>
+        </article>
+        <article class="review" aria-hidden="true">
+          <div class="review__stars">★ ★ ★ ★ ★</div>
+          <p class="review__quote">"I need Sabor at least once a week. Friendly staff, incredibly tasty menu. If you have not visited Sabor you NEED to!"</p>
+          <div class="review__attr"><span class="review__name">Regular</span><span class="review__source">Restaurantji</span></div>
+        </article>
+        <article class="review" aria-hidden="true">
+          <div class="review__stars">★ ★ ★ ★ ★</div>
+          <p class="review__quote">"Incredible food — the quesabirria tacos are worth every penny. The consommé for dipping puts it over the top. Marshall is lucky to have this place."</p>
+          <div class="review__attr"><span class="review__name">Jake T.</span><span class="review__source">Google · 5 ★</span></div>
+        </article>
+        <article class="review" aria-hidden="true">
+          <div class="review__stars">★ ★ ★ ★ ★</div>
+          <p class="review__quote">"Even the refried beans stand on their own here. Everything is fresh, made with care. You can taste the difference from other places."</p>
+          <div class="review__attr"><span class="review__name">Anna M.</span><span class="review__source">Yelp · 5 ★</span></div>
+        </article>
+        <article class="review" aria-hidden="true">
+          <div class="review__stars">★ ★ ★ ★ ★</div>
+          <p class="review__quote">"Carne asada nachos come in a generous size — we shared them with a table of four. Chips were fried to order. Absolutely coming back."</p>
+          <div class="review__attr"><span class="review__name">The Hendersons</span><span class="review__source">Google · 5 ★</span></div>
+        </article>
+        <article class="review" aria-hidden="true">
+          <div class="review__stars">★ ★ ★ ★ ★</div>
+          <p class="review__quote">"The horchata is unlike anything I've had in Minnesota. Creamy, perfectly spiced, and they make it fresh every day. It's worth the drive alone."</p>
+          <div class="review__attr"><span class="review__name">Maria R.</span><span class="review__source">Restaurant Guru</span></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">The room &amp; the food</span>
+        <h2>A look inside.</h2>
+      </div>
+      <div class="gallery">
+        <div class="photo-slot">SABOR letter wall</div>
+        <div class="photo-slot">The dining room</div>
+        <div class="photo-slot">Chips &amp; salsa</div>
+        <div class="photo-slot">Horchata</div>
+        <div class="photo-slot">Carne asada nachos</div>
+        <div class="photo-slot">Quesabirria close-up</div>
+        <div class="photo-slot">Pupusas on the plancha</div>
+        <div class="photo-slot">Let's eat sign</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catering CTA -->
+  <section class="cta-band">
+    <div class="cta-band__inner">
+      <div>
+        <h2>Feeding a crowd?</h2>
+        <p class="cta-band__sub">Trays of tacos, pans of birria, party-sized horchata. We cater offices, weddings, graduations and team dinners across southwest Minnesota.</p>
+      </div>
+      <a class="btn btn--marigold" href="/contact#catering">Plan an event →</a>
+    </div>
+  </section>
+
+  <Footer />
+</Layout>
+
+<script>
+  (function () {
+    const stage  = document.querySelector<HTMLElement>('.tamale-toggle__stage');
+    const panel1 = document.getElementById('tamalePanel1');
+    const panel2 = document.getElementById('tamalePanel2');
+    const btn    = document.getElementById('tamaleToggleBtn') as HTMLButtonElement | null;
+    if (!stage || !panel1 || !panel2 || !btn) return;
+
+    requestAnimationFrame(() => {
+      const h = stage.getBoundingClientRect().height;
+      if (h > 0) stage.style.minHeight = h + 'px';
+    });
+
+    let showingPhoto = false;
+    btn.addEventListener('click', () => {
+      showingPhoto = !showingPhoto;
+      panel1.classList.toggle('is-active', !showingPhoto);
+      panel1.setAttribute('aria-hidden', String(showingPhoto));
+      panel2.classList.toggle('is-active', showingPhoto);
+      panel2.setAttribute('aria-hidden', String(!showingPhoto));
+      btn.innerHTML = showingPhoto ? '← Back' : 'Next →';
+    });
+  })();
+</script>

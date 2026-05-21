@@ -1,0 +1,113 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="About — Sabor Latin Kitchen">
+  <Header currentPage="about" />
+
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="page-hero__inner">
+        <h1>
+          We're the spot
+          <em>at the top of the stairs.</em>
+        </h1>
+        <p>A small Latin kitchen on Main Street, run by a family that grew up cooking. We make Mexican and Guatemalan food the way it was made for us — from scratch, with attention, every day.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section class="section">
+    <div class="wrap">
+      <div class="split">
+        <div class="prose">
+          <span class="script">Our story</span>
+          <h2 style="margin-top: 4px;">Sabor means flavor.</h2>
+          <p>We opened Sabor because Marshall didn't have it yet — the kind of Latin food we'd grown up with, made the right way. Hand-pressed tortillas. Salsas built in the morning. Birria that takes seven hours and then keeps going on the plancha.</p>
+          <p><strong>"Sabor"</strong> is Spanish for flavor, and that's the whole job description. Everything on our menu has to earn its place, including the refried beans.</p>
+          <p>You'll find Mexican classics on one side of the menu — quesabirria, asada, al pastor — and a Guatemalan inheritance on the other. Pupusas, plantains, recado-rojo tamales every December. That's why we say <em>Latin Kitchen</em>, not just Mexican.</p>
+        </div>
+        <div class="story__visual" style="aspect-ratio: 4/5; max-width: 480px; justify-self: end;">
+          <div class="photo-slot" data-tone="dark">Door at the top of the stairs</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- The room -->
+  <section class="section" style="background: var(--bg-alt);">
+    <div class="wrap">
+      <div class="split split--flip">
+        <div class="prose">
+          <span class="script">The room</span>
+          <h2 style="margin-top: 4px;">Hip, warm &amp; modern.</h2>
+          <p>That's how a visitor from Chicago described it once, and we kept the phrase. Wood-beamed ceilings, track lighting, plants. A wall of faux-grass tile, a hand-painted "let's eat" sign over the counter, and our SABOR letters mounted on a plank of wood we cut ourselves.</p>
+          <p>The dining room seats around forty. Bring a date, bring the kids, bring the bowling team. We'll figure it out.</p>
+          <p><strong>Accessibility note:</strong> the front entrance is a flight of stairs from Main Street. The back entrance has fewer steps. Call ahead if we can help you get up here easily.</p>
+        </div>
+        <div class="story__visual" style="aspect-ratio: 4/5; max-width: 480px;">
+          <div class="photo-slot" data-tone="dark">Dining room · SABOR letter wall</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pull quote -->
+  <section class="pull" aria-label="Customer pullquote">
+    <div class="pull__inner">
+      <div class="pull__big" style="font-size: clamp(56px,8vw,120px);">5.0★</div>
+      <div class="pull__text" style="font-size: 22px; font-family: var(--font-display); line-height: 1.25;">
+        "Wow. Secret little Latin cuisine restaurant hidden at the top of the stairs in downtown Marshall. It will be hard to eat anywhere else when in Marshall."
+        <div style="font-family: var(--font-body); font-weight: 500; font-size: 13px; margin-top: 10px; opacity: 0.85; letter-spacing: 0.08em; text-transform: uppercase;">— Restaurant Guru reviewer</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How we cook -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head" style="text-align: center; align-items: center;">
+        <span class="eyebrow">House rules</span>
+        <h2>How we cook.</h2>
+      </div>
+      <div class="dishes">
+        <article class="dish-card" style="padding: 28px;">
+          <div style="font-family: var(--font-display); font-size: 48px; color: var(--accent); line-height: 1;">01</div>
+          <h3 style="margin-top: 12px;">Made today, eaten today.</h3>
+          <p class="dish-card__desc" style="margin-top: 8px;">Chips fried to order. Salsas built each morning. Tortillas pressed when you walk in.</p>
+        </article>
+        <article class="dish-card" style="padding: 28px;">
+          <div style="font-family: var(--font-display); font-size: 48px; color: var(--accent); line-height: 1;">02</div>
+          <h3 style="margin-top: 12px;">Latin, not just Mexican.</h3>
+          <p class="dish-card__desc" style="margin-top: 8px;">Pupusas, plantains, banana-leaf tamales — Guatemala lives on this menu, too.</p>
+        </article>
+        <article class="dish-card" style="padding: 28px;">
+          <div style="font-family: var(--font-display); font-size: 48px; color: var(--accent); line-height: 1;">03</div>
+          <h3 style="margin-top: 12px;">No corners cut.</h3>
+          <p class="dish-card__desc" style="margin-top: 8px;">Whole muscles braised low. Beans cooked from dry. Even the rice gets attention.</p>
+        </article>
+        <article class="dish-card" style="padding: 28px;">
+          <div style="font-family: var(--font-display); font-size: 48px; color: var(--accent); line-height: 1;">04</div>
+          <h3 style="margin-top: 12px;">Real people, real prices.</h3>
+          <p class="dish-card__desc" style="margin-top: 8px;">$10–$20 a person, generous portions, no service fees. You shouldn't need a special occasion.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-band">
+    <div class="cta-band__inner">
+      <div>
+        <h2>Hungry for the rest?</h2>
+        <p class="cta-band__sub">The menu has more where this came from. Come visit, or call us if you want to feed a crowd.</p>
+      </div>
+      <a class="btn btn--marigold" href="/menu">See the full menu →</a>
+    </div>
+  </section>
+
+  <Footer />
+</Layout>

@@ -1,0 +1,236 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="Visit — Sabor Latin Kitchen">
+  <Header currentPage="contact" />
+
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="page-hero__inner">
+        <h1>
+          Come on
+          <em>up.</em>
+        </h1>
+        <p>412 W Main Street, Marshall. Look for the black awning on the American Legion building. The door says SABOR. Climb the stairs — we'll have a table.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hours + Map -->
+  <section class="section">
+    <div class="wrap">
+      <div class="contact-grid">
+        <div class="map-card" aria-label="Map showing 412 W Main St, Marshall, MN">
+          <div class="map-card__streets"></div>
+          <div class="map-card__pin" aria-hidden="true"></div>
+          <div class="map-card__label">412 W Main St</div>
+        </div>
+        <div class="info-card">
+          <div class="info-row">
+            <span class="info-row__label">Address</span>
+            <span class="info-row__value">
+              412 W Main St<br />
+              Marshall, MN 56258<br />
+              <a href="https://maps.google.com/?q=412+W+Main+St+Marshall+MN" target="_blank" rel="noopener" style="font-family: var(--font-body); font-size: 14px; font-weight: 600;">Get directions →</a>
+            </span>
+          </div>
+          <div class="info-row">
+            <span class="info-row__label">Phone</span>
+            <span class="info-row__value"><a href="tel:+15077060201">(507) 706-0201</a></span>
+          </div>
+          <div class="info-row">
+            <span class="info-row__label">Hours</span>
+            <table class="hours-table">
+              <tr data-day="1"><td>Mon</td><td>11am – 7pm</td></tr>
+              <tr data-day="2"><td>Tue</td><td>11am – 7pm</td></tr>
+              <tr data-day="3"><td>Wed</td><td>11am – 7pm</td></tr>
+              <tr data-day="4"><td>Thu</td><td>11am – 7pm</td></tr>
+              <tr data-day="5"><td>Fri</td><td>11am – 8pm</td></tr>
+              <tr data-day="6"><td>Sat</td><td>11am – 7pm</td></tr>
+              <tr data-day="0"><td>Sun</td><td>Closed</td></tr>
+            </table>
+          </div>
+          <div class="info-row">
+            <span class="info-row__label">Parking</span>
+            <span class="info-row__value" style="font-size: 16px; font-family: var(--font-body); font-weight: 500; line-height: 1.5;">Free lot in the back. Street parking on Main when the lot fills up.</span>
+          </div>
+          <div class="info-row">
+            <span class="info-row__label">Accessibility</span>
+            <span class="info-row__value" style="font-size: 16px; font-family: var(--font-body); font-weight: 500; line-height: 1.5;">2nd floor — long staircase from Main. Back entrance has fewer steps. Call ahead and we'll help.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catering form -->
+  <section class="section" id="catering" style="background: var(--bg-alt);">
+    <div class="wrap">
+      <div class="contact-grid">
+        <div>
+          <span class="eyebrow">Catering inquiry</span>
+          <h2 style="margin: 8px 0 18px;">Let us feed your crowd.</h2>
+          <p class="prose" style="font-size: 17px;">From a 12-pack of burritos for the office to a wedding rehearsal taco bar, we cook for groups across southwest Minnesota. The more notice, the better — three days is great, a week is gold.</p>
+          <div style="margin-top: 32px; display: grid; gap: 16px;">
+            <div class="fact"><div class="fact__label">Min headcount</div><div class="fact__value" style="font-size: 20px;">15 people</div></div>
+            <div class="fact"><div class="fact__label">Lead time</div><div class="fact__value" style="font-size: 20px;">72 hours preferred</div></div>
+            <div class="fact"><div class="fact__label">Delivery</div><div class="fact__value" style="font-size: 20px;">Within ~50 mi of Marshall</div></div>
+          </div>
+        </div>
+        <form class="form" id="catering-form">
+          <div class="field">
+            <label for="cname">Your name</label>
+            <input id="cname" name="name" type="text" placeholder="First and last" required />
+          </div>
+          <div class="field--row">
+            <div class="field">
+              <label for="cemail">Email</label>
+              <input id="cemail" name="email" type="email" placeholder="you@email.com" required />
+            </div>
+            <div class="field">
+              <label for="cphone">Phone</label>
+              <input id="cphone" name="phone" type="tel" placeholder="(___) ___-____" />
+            </div>
+          </div>
+          <div class="field--row">
+            <div class="field">
+              <label for="cdate">Event date</label>
+              <input id="cdate" name="date" type="date" required />
+            </div>
+            <div class="field">
+              <label for="cguests">Headcount</label>
+              <input id="cguests" name="guests" type="number" min="15" placeholder="15+" required />
+            </div>
+          </div>
+          <div class="field">
+            <label for="ctype">Event type</label>
+            <select id="ctype" name="event-type">
+              <option>Office lunch</option>
+              <option>Wedding / rehearsal</option>
+              <option>Graduation</option>
+              <option>Birthday party</option>
+              <option>Team / sports</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cnotes">Anything we should know?</label>
+            <textarea id="cnotes" name="notes" placeholder="Dietary needs, dropoff vs. on-site, theme, etc."></textarea>
+          </div>
+          <div style="display: flex; gap: 14px; align-items: center; flex-wrap: wrap;">
+            <button class="btn btn--primary" type="submit">Send inquiry →</button>
+            <small style="color: var(--color-muted); font-size: 13px;">We'll reply within one business day.</small>
+          </div>
+          <p data-success hidden style="margin: 0; padding: 12px 14px; background: rgba(31,122,122,.1); color: var(--color-teal-deep); border-radius: 10px; font-size: 14px;">
+            ✓ Sent! We'll get back to you with a quote shortly.
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tamales pre-order -->
+  <section class="tamales" id="tamales">
+    <div class="tamales__inner">
+      <div>
+        <span class="eyebrow" style="color: var(--color-marigold);">Reserve · Pre-order &amp; prepay</span>
+        <h2>Tamales <em>for the holidays</em></h2>
+        <p class="tamales__lead">Christmas pre-orders: <strong style="color: var(--color-paper);">12/15&ndash;12/22</strong>. New Year's: <strong style="color: var(--color-paper);">12/15&ndash;12/29</strong>. Pickup anytime during business hours. We sell out — every year.</p>
+        <ul class="tamale-list" style="margin-top: 24px;">
+          <li class="tamale-row">
+            <span class="tamale-row__chip" data-color="green"></span>
+            <div><span class="tamale-row__name">Green Chile · Chicken</span><span class="tamale-row__sub">Mexican style · $3.00 each</span></div>
+            <span class="tamale-row__price">$3.00</span>
+          </li>
+          <li class="tamale-row">
+            <span class="tamale-row__chip" data-color="red"></span>
+            <div><span class="tamale-row__name">Red Chile · Pork</span><span class="tamale-row__sub">Mexican style · $3.00 each</span></div>
+            <span class="tamale-row__price">$3.00</span>
+          </li>
+          <li class="tamale-row">
+            <span class="tamale-row__chip" data-color="purple"></span>
+            <div><span class="tamale-row__name">Traditional Guatemalan</span><span class="tamale-row__sub">Banana leaf, recado rojo · $3.50 each</span></div>
+            <span class="tamale-row__price">$3.50</span>
+          </li>
+        </ul>
+      </div>
+
+      <form class="form" id="tamales-form" style="background: rgba(253,248,236,.06); border-color: rgba(253,248,236,.14); color: var(--color-paper);">
+        <div class="field">
+          <label for="tname" style="color: rgba(253,248,236,0.7);">Your name</label>
+          <input id="tname" type="text" required style="background: rgba(0,0,0,.25); color: var(--color-paper); border-color: rgba(253,248,236,.18);" />
+        </div>
+        <div class="field--row">
+          <div class="field">
+            <label for="tphone" style="color: rgba(253,248,236,0.7);">Phone</label>
+            <input id="tphone" type="tel" required style="background: rgba(0,0,0,.25); color: var(--color-paper); border-color: rgba(253,248,236,.18);" />
+          </div>
+          <div class="field">
+            <label for="tpickup" style="color: rgba(253,248,236,0.7);">Pickup window</label>
+            <select id="tpickup" style="background: rgba(0,0,0,.25); color: var(--color-paper); border-color: rgba(253,248,236,.18);">
+              <option>Christmas (by 12/23)</option>
+              <option>New Year's (by 12/29)</option>
+            </select>
+          </div>
+        </div>
+        <div class="field--row">
+          <div class="field">
+            <label for="tgreen" style="color: rgba(253,248,236,0.7);">Green chile (chicken)</label>
+            <input id="tgreen" type="number" min="0" placeholder="0" style="background: rgba(0,0,0,.25); color: var(--color-paper); border-color: rgba(253,248,236,.18);" />
+          </div>
+          <div class="field">
+            <label for="tred" style="color: rgba(253,248,236,0.7);">Red chile (pork)</label>
+            <input id="tred" type="number" min="0" placeholder="0" style="background: rgba(0,0,0,.25); color: var(--color-paper); border-color: rgba(253,248,236,.18);" />
+          </div>
+        </div>
+        <div class="field">
+          <label for="tguate" style="color: rgba(253,248,236,0.7);">Traditional Guatemalan</label>
+          <input id="tguate" type="number" min="0" placeholder="0" style="background: rgba(0,0,0,.25); color: var(--color-paper); border-color: rgba(253,248,236,.18);" />
+        </div>
+        <div style="display: flex; gap: 14px; align-items: center; flex-wrap: wrap;">
+          <button class="btn btn--marigold" type="submit">Reserve &amp; pay →</button>
+          <small style="color: rgba(253,248,236,.6); font-size: 13px;">We'll call to confirm and take payment.</small>
+        </div>
+        <p data-success hidden style="margin: 0; padding: 12px 14px; background: rgba(232,167,54,.12); color: var(--color-marigold); border-radius: 10px; font-size: 14px;">
+          ✓ Reservation received! We'll call you back to confirm and take payment.
+        </p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Social strip -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head" style="flex-direction: row; align-items: end; justify-content: space-between;">
+        <div>
+          <span class="eyebrow">@saborlatinkitchen</span>
+          <h2 style="margin-top: 6px;">From the kitchen.</h2>
+        </div>
+        <a class="btn btn--ghost btn--small" href="https://beacons.ai/saborlatinkitchen" target="_blank" rel="noopener">Follow on Instagram →</a>
+      </div>
+      <div class="social-strip-grid" style="display: grid; grid-template-columns: repeat(6,1fr); gap: 10px;">
+        {Array.from({length: 6}, (_, i) => (
+          <div style="aspect-ratio: 1; border-radius: 12px; overflow: hidden;">
+            <div class="photo-slot">@saborlatinkitchen post {i + 1}</div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <Footer />
+</Layout>
+
+<script>
+  document.getElementById('catering-form')?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    (e.currentTarget as HTMLFormElement).querySelector<HTMLElement>('[data-success]')!.hidden = false;
+  });
+  document.getElementById('tamales-form')?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    (e.currentTarget as HTMLFormElement).querySelector<HTMLElement>('[data-success]')!.hidden = false;
+  });
+</script>

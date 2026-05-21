@@ -1,0 +1,453 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="Menu — Sabor Latin Kitchen">
+  <Header currentPage="menu" />
+
+  <section class="menu-hero">
+    <div class="wrap wrap--narrow">
+      <h1>The <em>Menu</em></h1>
+      <p>Everything's made from scratch — chips, salsas, tortillas, marinades. Order at the counter, pick up out back, or call ahead. Prices in USD; subject to change without putting up a new sign.</p>
+    </div>
+  </section>
+
+  <nav class="menu-tabs" aria-label="Menu sections">
+    <div class="menu-tabs__inner" id="menu-tabs">
+      <a class="menu-tab" href="#tacos">Tacos</a>
+      <a class="menu-tab" href="#burritos">Burritos</a>
+      <a class="menu-tab" href="#plates">Plates &amp; Pupusas</a>
+      <a class="menu-tab" href="#nachos">Nachos &amp; Sides</a>
+      <a class="menu-tab" href="#weekend">Weekend Specials</a>
+      <a class="menu-tab" href="#drinks">Drinks</a>
+      <a class="menu-tab" href="#tamales">Holiday Tamales</a>
+    </div>
+  </nav>
+
+  <main class="wrap" id="order">
+
+    <!-- Tacos -->
+    <section class="menu-category" id="tacos">
+      <header class="menu-category__head">
+        <div>
+          <div class="menu-category__num">01 · Tacos</div>
+          <h2 class="menu-category__title">Tacos <em>al pastor, al gusto</em></h2>
+        </div>
+        <p class="menu-category__intro">On hand-pressed corn tortillas. Topped with cilantro, onion &amp; a lime wedge unless you say otherwise.</p>
+      </header>
+      <div class="menu-grid">
+        <article class="menu-item">
+          <div class="menu-item__photo"><img src="/images/menu/Quesabirria Tacos.png" alt="Quesabirria Tacos" loading="lazy" /></div>
+          <div class="menu-item__body">
+            <div class="menu-item__top">
+              <div class="menu-item__name">Quesabirria <span class="spice" data-level="2" aria-label="medium spice"><i></i><i></i><i></i></span></div>
+              <div class="menu-item__price">$13.99</div>
+            </div>
+            <p class="menu-item__desc">Three crispy tacos with slow-braised birria and melted Oaxaca. Served with a cup of consommé for dipping. This is the one.</p>
+            <div class="menu-item__tags"><span class="tag tag--star">Most loved</span></div>
+          </div>
+        </article>
+        <article class="menu-item">
+          <div class="menu-item__photo"><img src="/images/menu/Carne Asada Taco.png" alt="Carne Asada Taco" loading="lazy" /></div>
+          <div class="menu-item__body">
+            <div class="menu-item__top">
+              <div class="menu-item__name">Carne Asada Taco <span class="spice" data-level="1"><i></i><i></i><i></i></span></div>
+              <div class="menu-item__price">$4.25</div>
+            </div>
+            <p class="menu-item__desc">Marinated, grilled, sliced. Cilantro, onion, lime. Order three.</p>
+            <div class="menu-item__tags"><span class="tag tag--gf">GF</span></div>
+          </div>
+        </article>
+        <article class="menu-item">
+          <div class="menu-item__photo"><img src="/images/menu/Al Pastor.png" alt="Al Pastor Taco" loading="lazy" /></div>
+          <div class="menu-item__body">
+            <div class="menu-item__top">
+              <div class="menu-item__name">Al Pastor <span class="spice" data-level="2"><i></i><i></i><i></i></span></div>
+              <div class="menu-item__price">$4.25</div>
+            </div>
+            <p class="menu-item__desc">Marinated pork shoulder with chiles, achiote and pineapple. The favorite of more than one reviewer.</p>
+            <div class="menu-item__tags"></div>
+          </div>
+        </article>
+        <article class="menu-item">
+          <div class="menu-item__photo"><img src="/images/menu/Pollo Asado.png" alt="Pollo Asado Taco" loading="lazy" /></div>
+          <div class="menu-item__body">
+            <div class="menu-item__top">
+              <div class="menu-item__name">Pollo Asado <span class="spice" data-level="1"><i></i><i></i><i></i></span></div>
+              <div class="menu-item__price">$4.00</div>
+            </div>
+            <p class="menu-item__desc">Citrus-marinated chicken thigh, charred edges, salsa verde.</p>
+            <div class="menu-item__tags"></div>
+          </div>
+        </article>
+        <article class="menu-item">
+          <div class="menu-item__photo"><div class="photo-slot">Chorizo taco</div></div>
+          <div class="menu-item__body">
+            <div class="menu-item__top">
+              <div class="menu-item__name">Chorizo <span class="spice" data-level="3"><i></i><i></i><i></i></span></div>
+              <div class="menu-item__price">$4.25</div>
+            </div>
+            <p class="menu-item__desc">House chorizo with potato, queso fresco, salsa roja.</p>
+            <div class="menu-item__tags"><span class="tag tag--hot">Spicy</span></div>
+          </div>
+        </article>
+        <article class="menu-item">
+          <div class="menu-item__photo"><div class="photo-slot">Vegetarian taco</div></div>
+          <div class="menu-item__body">
+            <div class="menu-item__top">
+              <div class="menu-item__name">Calabaza Asada <span class="spice" data-level="1"><i></i><i></i><i></i></span></div>
+              <div class="menu-item__price">$3.75</div>
+            </div>
+            <p class="menu-item__desc">Charred squash, black beans, cotija, salsa macha.</p>
+            <div class="menu-item__tags"><span class="tag tag--veg">Vegetarian</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Burritos -->
+    <section class="menu-category" id="burritos">
+      <header class="menu-category__head">
+        <div>
+          <div class="menu-category__num">02 · Burritos</div>
+          <h2 class="menu-category__title">Burritos <em>large &amp; in charge</em></h2>
+        </div>
+        <p class="menu-category__intro">Each wrapped in foil, served with chips. Customers describe them as "generously filled" and "must-try."</p>
+      </header>
+      <div class="menu-grid">
+        <article class="menu-item">
+          <div class="menu-item__photo">
+            <img src="/images/menu/California Burrito.png" alt="California Burrito" loading="lazy" />
+          </div>
+          <div class="menu-item__body">
+            <div class="menu-item__top">
+              <div class="menu-item__name">California Burrito</div>
+              <div class="menu-item__price">$13.50</div>
+            </div>
+            <p class="menu-item__desc">Carne asada, fries inside, cheese, sour cream, pico. The flagship.</p>
+            <div class="menu-item__tags"><span class="tag tag--star">Top seller</span></div>
+          </div>
+        </article>
+        <article class="menu-item">
+          <div class="menu-item__photo"><img src="/images/menu/Sabor Burrito.png" alt="Sabor Burrito" loading="lazy" /></div>
+          <div class="menu-item__body">
+            <div class="menu-item__top">
+              <div class="menu-item__name">Sabor Burrito</div>
+              <div class="menu-item__price">$12.50</div>
+            </div>
+            <p class="menu-item__desc">Your choice of meat, rice, refried beans, cheese, lettuce, pico, crema.</p>
+            <div class="menu-item__tags"></div>
+          </div>
+        </article>
+        <article class="menu-item">
+          <div class="menu-item__photo"><div class="photo-slot">Birria burrito</div></div>
+          <div class="menu-item__body">
+            <div class="menu-item__top">
+              <div class="menu-item__name">Birria Burrito <span class="spice" data-level="2"><i></i><i></i><i></i></span></div>
+              <div class="menu-item__price">$14.00</div>
+            </div>
+            <p class="menu-item__desc">Birria, Oaxaca, rice, beans, all crisped on the plancha. Consommé on the side.</p>
+            <div class="menu-item__tags"><span class="tag tag--hot">Spicy</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Plates & Pupusas -->
+    <section class="menu-category" id="plates">
+      <header class="menu-category__head">
+        <div>
+          <div class="menu-category__num">03 · Plates &amp; Pupusas</div>
+          <h2 class="menu-category__title">Plates &amp; Pupusas <em>la cocina latina</em></h2>
+        </div>
+        <p class="menu-category__intro">The Guatemalan side of the kitchen — pillowy, comforting, served with curtido.</p>
+      </header>
+      <div class="menu-grid">
+        <article class="menu-item">
+          <div class="menu-item__photo"><img src="/images/menu/Sabor Pupusa.png" alt="Sabor Pupusa Plate" loading="lazy" /></div>
+          <div class="menu-item__body">
+            <div class="menu-item__top">
+              <div class="menu-item__name">Sabor Pupusa Plate</div>
+              <div class="menu-item__price">$11.00</div>
+            </div>
+            <p class="menu-item__desc">Two pupusas (your choice of cheese, bean &amp; cheese, or loroco), curtido, salsa roja, sweet plantains.</p>
+            <div class="menu-item__tags"><span class="tag tag--star">Comfort</span></div>
+          </div>
+        </article>
+        <article class="menu-item">
+          <div class="menu-item__photo"><div class="photo-slot">Single pupusa</div></div>
+          <div class="menu-item__body">
+            <div class="menu-item__top">
+              <div class="menu-item__name">Single Pupusa</div>
+              <div class="menu-item__price">$4.25</div>
+            </div>
+            <p class="menu-item__desc">One handmade pupusa, your filling. Add a side of beans for $1.50.</p>
+            <div class="menu-item__tags"></div>
+          </div>
+        </article>
+        <article class="menu-item">
+          <div class="menu-item__photo"><div class="photo-slot">Asada plate</div></div>
+          <div class="menu-item__body">
+            <div class="menu-item__top">
+              <div class="menu-item__name">Carne Asada Plate</div>
+              <div class="menu-item__price">$15.00</div>
+            </div>
+            <p class="menu-item__desc">Grilled steak, rice, refried beans, charred scallion, tortillas on the side.</p>
+            <div class="menu-item__tags"><span class="tag tag--gf">GF option</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Nachos & Sides -->
+    <section class="menu-category" id="nachos">
+      <header class="menu-category__head">
+        <div>
+          <div class="menu-category__num">04 · Nachos &amp; Sides</div>
+          <h2 class="menu-category__title">Nachos &amp; Sides <em>compártelo</em></h2>
+        </div>
+        <p class="menu-category__intro">"Carne asada nachos come in a generous size" — customer review. Confirmed.</p>
+      </header>
+      <div class="menu-grid">
+        <article class="menu-item">
+          <div class="menu-item__photo"><img src="/images/menu/Carne Asada Nachos.png" alt="Carne Asada Nachos" loading="lazy" /></div>
+          <div class="menu-item__body">
+            <div class="menu-item__top">
+              <div class="menu-item__name">Carne Asada Nachos</div>
+              <div class="menu-item__price">$12.75</div>
+            </div>
+            <p class="menu-item__desc">House-fried chips, asada, refried beans, cheese, jalapeños, pico, crema.</p>
+            <div class="menu-item__tags"><span class="tag tag--star">Shareable</span></div>
+          </div>
+        </article>
+        <article class="menu-item">
+          <div class="menu-item__photo"><img src="/images/menu/Pollo Nachos.png" alt="Pollo Nachos" loading="lazy" /></div>
+          <div class="menu-item__body">
+            <div class="menu-item__top">
+              <div class="menu-item__name">Pollo Nachos</div>
+              <div class="menu-item__price">$12.75</div>
+            </div>
+            <p class="menu-item__desc">Citrus-marinated chicken, all the fixings.</p>
+            <div class="menu-item__tags"></div>
+          </div>
+        </article>
+        <article class="menu-item">
+          <div class="menu-item__photo"><div class="photo-slot">Chips and salsa</div></div>
+          <div class="menu-item__body">
+            <div class="menu-item__top">
+              <div class="menu-item__name">Chips &amp; Salsa</div>
+              <div class="menu-item__price">$4.50</div>
+            </div>
+            <p class="menu-item__desc">Fried to order. Two house salsas: rojo (smoky) and verde (bright).</p>
+            <div class="menu-item__tags"><span class="tag tag--veg">Vegetarian</span></div>
+          </div>
+        </article>
+        <article class="menu-item">
+          <div class="menu-item__photo"><div class="photo-slot">Chips and guac</div></div>
+          <div class="menu-item__body">
+            <div class="menu-item__top">
+              <div class="menu-item__name">Chips &amp; Guac</div>
+              <div class="menu-item__price">$7.50</div>
+            </div>
+            <p class="menu-item__desc">Made by hand. "The chips and guac was on point." — actual reviewer.</p>
+            <div class="menu-item__tags"><span class="tag tag--veg">Vegetarian</span></div>
+          </div>
+        </article>
+        <article class="menu-item">
+          <div class="menu-item__photo"><div class="photo-slot">Refried beans</div></div>
+          <div class="menu-item__body">
+            <div class="menu-item__top">
+              <div class="menu-item__name">Refried Beans</div>
+              <div class="menu-item__price">$3.00</div>
+            </div>
+            <p class="menu-item__desc">"Even the refried beans stand on their own." (We agree.)</p>
+            <div class="menu-item__tags"><span class="tag tag--veg">Vegetarian</span></div>
+          </div>
+        </article>
+        <article class="menu-item">
+          <div class="menu-item__photo"><div class="photo-slot">Spanish rice</div></div>
+          <div class="menu-item__body">
+            <div class="menu-item__top">
+              <div class="menu-item__name">Spanish Rice</div>
+              <div class="menu-item__price">$3.00</div>
+            </div>
+            <p class="menu-item__desc">Tomato, onion, garlic, a little chicken stock.</p>
+            <div class="menu-item__tags"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Weekend Specials -->
+    <section class="menu-category" id="weekend">
+      <header class="menu-category__head">
+        <div>
+          <div class="menu-category__num">05 · Weekend Specials</div>
+          <h2 class="menu-category__title">Weekend <em>Specials</em></h2>
+        </div>
+        <p class="menu-category__intro">Friday + Saturday only, until we sell out. Call ahead so we save you a plate.</p>
+      </header>
+      <div class="menu-grid">
+        <article class="menu-item">
+          <div class="menu-item__photo"><div class="photo-slot">Beef ribs plate</div></div>
+          <div class="menu-item__body">
+            <div class="menu-item__top">
+              <div class="menu-item__name">Beef Ribs Plate</div>
+              <div class="menu-item__price">$15.00</div>
+            </div>
+            <p class="menu-item__desc">"Tender, succulent, deep marinade flavors. Loved everything that came with it, down to the grilled scallion stalks." Comes with rice, beans, tortillas.</p>
+            <div class="menu-item__tags"><span class="tag tag--star">Fan favorite</span></div>
+          </div>
+        </article>
+        <article class="menu-item">
+          <div class="menu-item__photo"><div class="photo-slot">Birria bowl</div></div>
+          <div class="menu-item__body">
+            <div class="menu-item__top">
+              <div class="menu-item__name">Birria Bowl <span class="spice" data-level="2"><i></i><i></i><i></i></span></div>
+              <div class="menu-item__price">$14.50</div>
+            </div>
+            <p class="menu-item__desc">A bowl of birria with consommé, onion, cilantro, lime &amp; warm tortillas.</p>
+            <div class="menu-item__tags"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Drinks -->
+    <section class="menu-category" id="drinks">
+      <header class="menu-category__head">
+        <div>
+          <div class="menu-category__num">06 · Drinks</div>
+          <h2 class="menu-category__title">Drinks <em>refrescos</em></h2>
+        </div>
+        <p class="menu-category__intro">Made in-house when it counts.</p>
+      </header>
+      <div class="menu-grid">
+        <article class="menu-item">
+          <div class="menu-item__photo"><div class="photo-slot">Horchata</div></div>
+          <div class="menu-item__body">
+            <div class="menu-item__top">
+              <div class="menu-item__name">Horchata</div>
+              <div class="menu-item__price">$3.50</div>
+            </div>
+            <p class="menu-item__desc">Rice, cinnamon, vanilla, cream. Cold and a little sweet.</p>
+            <div class="menu-item__tags"><span class="tag tag--star">Famous</span></div>
+          </div>
+        </article>
+        <article class="menu-item">
+          <div class="menu-item__photo"><div class="photo-slot">Agua de Jamaica</div></div>
+          <div class="menu-item__body">
+            <div class="menu-item__top">
+              <div class="menu-item__name">Agua de Jamaica</div>
+              <div class="menu-item__price">$3.50</div>
+            </div>
+            <p class="menu-item__desc">Hibiscus, lime, a touch of cane sugar. Brewed fresh.</p>
+            <div class="menu-item__tags"><span class="tag tag--veg">Vegan</span></div>
+          </div>
+        </article>
+        <article class="menu-item">
+          <div class="menu-item__photo"><div class="photo-slot">Jarritos</div></div>
+          <div class="menu-item__body">
+            <div class="menu-item__top">
+              <div class="menu-item__name">Jarritos · bottle</div>
+              <div class="menu-item__price">$2.75</div>
+            </div>
+            <p class="menu-item__desc">Mandarin, tamarind, lime, sangria.</p>
+            <div class="menu-item__tags"></div>
+          </div>
+        </article>
+        <article class="menu-item">
+          <div class="menu-item__photo"><div class="photo-slot">Mexican Coke</div></div>
+          <div class="menu-item__body">
+            <div class="menu-item__top">
+              <div class="menu-item__name">Mexican Coke</div>
+              <div class="menu-item__price">$3.00</div>
+            </div>
+            <p class="menu-item__desc">Cane sugar. Glass bottle. The good one.</p>
+            <div class="menu-item__tags"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Holiday Tamales -->
+    <section class="menu-category" id="tamales">
+      <header class="menu-category__head">
+        <div>
+          <div class="menu-category__num">07 · Holiday Tamales</div>
+          <h2 class="menu-category__title">Holiday <em>Tamales</em></h2>
+        </div>
+        <p class="menu-category__intro">Pre-order &amp; prepay during the holiday window. Made to order — no walk-ins, no exceptions.</p>
+      </header>
+      <div class="menu-grid">
+        <article class="menu-item">
+          <div class="menu-item__photo"><div class="photo-slot">Green chile tamale</div></div>
+          <div class="menu-item__body">
+            <div class="menu-item__top">
+              <div class="menu-item__name">Green Chile Mexican</div>
+              <div class="menu-item__price">$3.00 / ea</div>
+            </div>
+            <p class="menu-item__desc">Chicken, roasted Hatch green chile, corn masa. Steamed in corn husk.</p>
+            <div class="menu-item__tags"><span class="tag tag--gf">GF</span></div>
+          </div>
+        </article>
+        <article class="menu-item">
+          <div class="menu-item__photo"><div class="photo-slot">Red chile tamale</div></div>
+          <div class="menu-item__body">
+            <div class="menu-item__top">
+              <div class="menu-item__name">Red Chile Mexican</div>
+              <div class="menu-item__price">$3.00 / ea</div>
+            </div>
+            <p class="menu-item__desc">Slow-braised pork, dried red chile sauce, corn masa.</p>
+            <div class="menu-item__tags"><span class="tag tag--gf">GF</span></div>
+          </div>
+        </article>
+        <article class="menu-item">
+          <div class="menu-item__photo"><div class="photo-slot">Guatemalan tamale</div></div>
+          <div class="menu-item__body">
+            <div class="menu-item__top">
+              <div class="menu-item__name">Traditional Guatemalan</div>
+              <div class="menu-item__price">$3.50 / ea</div>
+            </div>
+            <p class="menu-item__desc">Recado rojo, olive, raisin, banana-leaf wrapped. Soft and rich.</p>
+            <div class="menu-item__tags"><span class="tag tag--star">Traditional</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div style="margin-top: 36px; padding: 28px; background: var(--bg-alt); border-radius: var(--radius); border: 1px dashed var(--rule); display: flex; gap: 24px; justify-content: space-between; align-items: center; flex-wrap: wrap;">
+        <div>
+          <div class="eyebrow" style="margin-bottom: 6px;">Pre-order window</div>
+          <p style="margin:0; color: var(--color-ink); font-size: 16px; max-width: 56ch;">Christmas: <strong>12/15&ndash;12/22</strong> · New Year's: <strong>12/15&ndash;12/29</strong> · Pickup anytime during business hours.</p>
+        </div>
+        <a class="btn btn--primary" href="/contact#tamales">Reserve your tamales →</a>
+      </div>
+    </section>
+
+  </main>
+
+  <div style="margin-top: 96px;">
+    <Footer />
+  </div>
+</Layout>
+
+<script>
+  (function () {
+    const tabs = document.querySelectorAll<HTMLAnchorElement>('.menu-tab');
+    const sections = [...document.querySelectorAll<HTMLElement>('.menu-category')];
+    function setActive() {
+      const y = window.scrollY + 200;
+      let active = sections[0];
+      for (const s of sections) {
+        if (s.offsetTop <= y) active = s;
+      }
+      tabs.forEach((t) => {
+        t.setAttribute('aria-current', t.getAttribute('href') === '#' + active.id ? 'true' : 'false');
+      });
+    }
+    window.addEventListener('scroll', setActive, { passive: true });
+    setActive();
+  })();
+</script>
