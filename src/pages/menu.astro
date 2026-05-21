@@ -2,6 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+const b = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
 <Layout title="Menu — Sabor Latin Kitchen">
@@ -39,7 +40,7 @@ import Footer from '../components/Footer.astro';
       </header>
       <div class="menu-grid">
         <article class="menu-item">
-          <div class="menu-item__photo"><img src="/images/menu/Quesabirria Tacos.png" alt="Quesabirria Tacos" loading="lazy" /></div>
+          <div class="menu-item__photo"><img src={`${b}/images/menu/Quesabirria Tacos.png`} alt="Quesabirria Tacos" loading="lazy" /></div>
           <div class="menu-item__body">
             <div class="menu-item__top">
               <div class="menu-item__name">Quesabirria <span class="spice" data-level="2" aria-label="medium spice"><i></i><i></i><i></i></span></div>
@@ -50,7 +51,7 @@ import Footer from '../components/Footer.astro';
           </div>
         </article>
         <article class="menu-item">
-          <div class="menu-item__photo"><img src="/images/menu/Carne Asada Taco.png" alt="Carne Asada Taco" loading="lazy" /></div>
+          <div class="menu-item__photo"><img src={`${b}/images/menu/Carne Asada Taco.png`} alt="Carne Asada Taco" loading="lazy" /></div>
           <div class="menu-item__body">
             <div class="menu-item__top">
               <div class="menu-item__name">Carne Asada Taco <span class="spice" data-level="1"><i></i><i></i><i></i></span></div>
@@ -61,7 +62,7 @@ import Footer from '../components/Footer.astro';
           </div>
         </article>
         <article class="menu-item">
-          <div class="menu-item__photo"><img src="/images/menu/Al Pastor.png" alt="Al Pastor Taco" loading="lazy" /></div>
+          <div class="menu-item__photo"><img src={`${b}/images/menu/Al Pastor.png`} alt="Al Pastor Taco" loading="lazy" /></div>
           <div class="menu-item__body">
             <div class="menu-item__top">
               <div class="menu-item__name">Al Pastor <span class="spice" data-level="2"><i></i><i></i><i></i></span></div>
@@ -72,7 +73,7 @@ import Footer from '../components/Footer.astro';
           </div>
         </article>
         <article class="menu-item">
-          <div class="menu-item__photo"><img src="/images/menu/Pollo Asado.png" alt="Pollo Asado Taco" loading="lazy" /></div>
+          <div class="menu-item__photo"><img src={`${b}/images/menu/Pollo Asado.png`} alt="Pollo Asado Taco" loading="lazy" /></div>
           <div class="menu-item__body">
             <div class="menu-item__top">
               <div class="menu-item__name">Pollo Asado <span class="spice" data-level="1"><i></i><i></i><i></i></span></div>
@@ -119,7 +120,7 @@ import Footer from '../components/Footer.astro';
       <div class="menu-grid">
         <article class="menu-item">
           <div class="menu-item__photo">
-            <img src="/images/menu/California Burrito.png" alt="California Burrito" loading="lazy" />
+            <img src={`${b}/images/menu/California Burrito.png`} alt="California Burrito" loading="lazy" />
           </div>
           <div class="menu-item__body">
             <div class="menu-item__top">
@@ -131,7 +132,7 @@ import Footer from '../components/Footer.astro';
           </div>
         </article>
         <article class="menu-item">
-          <div class="menu-item__photo"><img src="/images/menu/Sabor Burrito.png" alt="Sabor Burrito" loading="lazy" /></div>
+          <div class="menu-item__photo"><img src={`${b}/images/menu/Sabor Burrito.png`} alt="Sabor Burrito" loading="lazy" /></div>
           <div class="menu-item__body">
             <div class="menu-item__top">
               <div class="menu-item__name">Sabor Burrito</div>
@@ -166,7 +167,7 @@ import Footer from '../components/Footer.astro';
       </header>
       <div class="menu-grid">
         <article class="menu-item">
-          <div class="menu-item__photo"><img src="/images/menu/Sabor Pupusa.png" alt="Sabor Pupusa Plate" loading="lazy" /></div>
+          <div class="menu-item__photo"><img src={`${b}/images/menu/Sabor Pupusa.png`} alt="Sabor Pupusa Plate" loading="lazy" /></div>
           <div class="menu-item__body">
             <div class="menu-item__top">
               <div class="menu-item__name">Sabor Pupusa Plate</div>
@@ -212,7 +213,7 @@ import Footer from '../components/Footer.astro';
       </header>
       <div class="menu-grid">
         <article class="menu-item">
-          <div class="menu-item__photo"><img src="/images/menu/Carne Asada Nachos.png" alt="Carne Asada Nachos" loading="lazy" /></div>
+          <div class="menu-item__photo"><img src={`${b}/images/menu/Carne Asada Nachos.png`} alt="Carne Asada Nachos" loading="lazy" /></div>
           <div class="menu-item__body">
             <div class="menu-item__top">
               <div class="menu-item__name">Carne Asada Nachos</div>
@@ -223,7 +224,7 @@ import Footer from '../components/Footer.astro';
           </div>
         </article>
         <article class="menu-item">
-          <div class="menu-item__photo"><img src="/images/menu/Pollo Nachos.png" alt="Pollo Nachos" loading="lazy" /></div>
+          <div class="menu-item__photo"><img src={`${b}/images/menu/Pollo Nachos.png`} alt="Pollo Nachos" loading="lazy" /></div>
           <div class="menu-item__body">
             <div class="menu-item__top">
               <div class="menu-item__name">Pollo Nachos</div>
@@ -422,7 +423,7 @@ import Footer from '../components/Footer.astro';
           <div class="eyebrow" style="margin-bottom: 6px;">Pre-order window</div>
           <p style="margin:0; color: var(--color-ink); font-size: 16px; max-width: 56ch;">Christmas: <strong>12/15&ndash;12/22</strong> · New Year's: <strong>12/15&ndash;12/29</strong> · Pickup anytime during business hours.</p>
         </div>
-        <a class="btn btn--primary" href="/contact#tamales">Reserve your tamales →</a>
+        <a class="btn btn--primary" href={`${b}/contact#tamales`}>Reserve your tamales →</a>
       </div>
     </section>
 

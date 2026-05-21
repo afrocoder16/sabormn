@@ -1,10 +1,11 @@
 ---
+const b = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
 <footer class="site-footer">
   <div class="site-footer__grid">
     <div>
-      <a class="brand" href="/">
+      <a class="brand" href={`${b}/`}>
         <span class="brand__mark">SABOR</span>
         <span class="brand__sub">latin kitchen</span>
       </a>
@@ -52,9 +53,9 @@
         </a>
       </div>
       <ul style="margin-top: 16px;">
-        <li><a href="/menu">Menu</a></li>
-        <li><a href="/contact#catering">Catering inquiry</a></li>
-        <li><a href="/contact#tamales">Tamale pre-order</a></li>
+        <li><a href={`${b}/menu`}>Menu</a></li>
+        <li><a href={`${b}/contact#catering`}>Catering inquiry</a></li>
+        <li><a href={`${b}/contact#tamales`}>Tamale pre-order</a></li>
       </ul>
     </div>
   </div>

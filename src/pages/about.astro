@@ -2,6 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+const b = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
 <Layout title="About — Sabor Latin Kitchen">
@@ -105,7 +106,7 @@ import Footer from '../components/Footer.astro';
         <h2>Hungry for the rest?</h2>
         <p class="cta-band__sub">The menu has more where this came from. Come visit, or call us if you want to feed a crowd.</p>
       </div>
-      <a class="btn btn--marigold" href="/menu">See the full menu →</a>
+      <a class="btn btn--marigold" href={`${b}/menu`}>See the full menu →</a>
     </div>
   </section>
 

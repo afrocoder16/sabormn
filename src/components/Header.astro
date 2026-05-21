@@ -3,26 +3,27 @@ interface Props {
   currentPage?: 'home' | 'menu' | 'about' | 'contact';
 }
 const { currentPage = 'home' } = Astro.props;
+const b = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
 <header class="site-header">
   <div class="site-header__bar">
-    <a class="brand" href="/">
+    <a class="brand" href={`${b}/`}>
       <span class="brand__mark">SABOR</span>
       <span class="brand__sub">latin kitchen</span>
     </a>
     <nav class="site-nav" aria-label="Primary" id="site-nav">
-      <a href="/" aria-current={currentPage === 'home' ? 'page' : undefined}>Home</a>
-      <a href="/menu" aria-current={currentPage === 'menu' ? 'page' : undefined}>Menu</a>
-      <a href="/about" aria-current={currentPage === 'about' ? 'page' : undefined}>About</a>
-      <a href="/contact" aria-current={currentPage === 'contact' ? 'page' : undefined}>Visit</a>
+      <a href={`${b}/`} aria-current={currentPage === 'home' ? 'page' : undefined}>Home</a>
+      <a href={`${b}/menu`} aria-current={currentPage === 'menu' ? 'page' : undefined}>Menu</a>
+      <a href={`${b}/about`} aria-current={currentPage === 'about' ? 'page' : undefined}>About</a>
+      <a href={`${b}/contact`} aria-current={currentPage === 'contact' ? 'page' : undefined}>Visit</a>
     </nav>
     <div class="header-cta">
       <span class="status-badge" data-status-badge>
         <span class="status-badge__dot" aria-hidden="true"></span>
         <span class="status-badge__text">Checking hours…</span>
       </span>
-      <a class="btn btn--primary btn--small" href="/menu">Order Online</a>
+      <a class="btn btn--primary btn--small" href={`${b}/menu`}>Order Online</a>
       <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
         <span></span><span></span><span></span>
       </button>
@@ -33,10 +34,10 @@ const { currentPage = 'home' } = Astro.props;
 <!-- Mobile nav drawer -->
 <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
   <nav aria-label="Mobile navigation">
-    <a href="/" aria-current={currentPage === 'home' ? 'page' : undefined}>Home</a>
-    <a href="/menu" aria-current={currentPage === 'menu' ? 'page' : undefined}>Menu</a>
-    <a href="/about" aria-current={currentPage === 'about' ? 'page' : undefined}>About</a>
-    <a href="/contact" aria-current={currentPage === 'contact' ? 'page' : undefined}>Visit</a>
+    <a href={`${b}/`} aria-current={currentPage === 'home' ? 'page' : undefined}>Home</a>
+    <a href={`${b}/menu`} aria-current={currentPage === 'menu' ? 'page' : undefined}>Menu</a>
+    <a href={`${b}/about`} aria-current={currentPage === 'about' ? 'page' : undefined}>About</a>
+    <a href={`${b}/contact`} aria-current={currentPage === 'contact' ? 'page' : undefined}>Visit</a>
     <a href="tel:+15077060201" class="mobile-nav__call">Call (507) 706-0201</a>
   </nav>
 </div>

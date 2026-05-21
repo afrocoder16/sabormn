@@ -2,6 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+const b = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
 <Layout>
@@ -26,13 +27,13 @@ import Footer from '../components/Footer.astro';
           Step in for a hot plate or call ahead — we'll have it ready.
         </p>
         <div class="hero__ctas">
-          <a class="btn btn--primary" href="/menu">View the menu →</a>
+          <a class="btn btn--primary" href={`${b}/menu`}>View the menu →</a>
           <a class="btn btn--ghost" href="tel:+15077060201">Call (507) 706-0201</a>
         </div>
       </div>
 
       <div class="hero__visual" aria-label="A taco that tilts and drips as you scroll">
-        <img class="hero-taco" src="/images/taco-hero-removebg-preview.png" alt="Sabor quesabirria taco" role="presentation" />
+        <img class="hero-taco" src={`${b}/images/taco-hero-removebg-preview.png`} alt="Sabor quesabirria taco" role="presentation" />
         <span class="hero-drip hero-drip--a" aria-hidden="true"></span>
         <span class="hero-drip hero-drip--b" aria-hidden="true"></span>
         <span class="hero-drip hero-drip--c" aria-hidden="true"></span>
@@ -89,7 +90,7 @@ import Footer from '../components/Footer.astro';
 
         <article class="dish-card">
           <div class="dish-card__photo">
-            <img src="/images/menu/Quesabirria Tacos.png" alt="Quesabirria Tacos" loading="lazy" />
+            <img src={`${b}/images/menu/Quesabirria Tacos.png`} alt="Quesabirria Tacos" loading="lazy" />
           </div>
           <div class="dish-card__body">
             <div class="dish-card__name">Quesabirria Tacos</div>
@@ -103,7 +104,7 @@ import Footer from '../components/Footer.astro';
 
         <article class="dish-card">
           <div class="dish-card__photo">
-            <img src="/images/menu/California Burrito.png" alt="California Burrito" loading="lazy" />
+            <img src={`${b}/images/menu/California Burrito.png`} alt="California Burrito" loading="lazy" />
           </div>
           <div class="dish-card__body">
             <div class="dish-card__name">California Burrito</div>
@@ -117,7 +118,7 @@ import Footer from '../components/Footer.astro';
 
         <article class="dish-card">
           <div class="dish-card__photo">
-            <img src="/images/menu/Sabor Pupusa.png" alt="Sabor Pupusa Plate" loading="lazy" />
+            <img src={`${b}/images/menu/Sabor Pupusa.png`} alt="Sabor Pupusa Plate" loading="lazy" />
           </div>
           <div class="dish-card__body">
             <div class="dish-card__name">Sabor Pupusa Plate</div>
@@ -152,7 +153,7 @@ import Footer from '../components/Footer.astro';
     <div class="wrap">
       <div class="story">
         <div class="story__visual">
-          <img src="/images/sabor.png" alt="The entrance to Sabor Latin Kitchen" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
+          <img src={`${b}/images/sabor.png`} alt="The entrance to Sabor Latin Kitchen" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
           <div class="stamp stamp--floating" aria-label="Marshall's best-kept secret">
             <span class="stamp__top">★ Marshall ★</span>
             <span class="stamp__main">BEST KEPT</span>
@@ -197,7 +198,7 @@ import Footer from '../components/Footer.astro';
         <span class="eyebrow" style="color: var(--color-marigold);">Annual tradition · Pre-order</span>
         <h2>Holiday <em>Tamales</em>.</h2>
         <p class="tamales__lead">Three styles, all made to order. Pre-order &amp; prepay during the Christmas (12/15–12/22) and New Year's (12/15–12/29) windows. Once they sell out, that's it until next year.</p>
-        <a class="btn btn--marigold" href="/contact#tamales">Pre-order tamales →</a>
+        <a class="btn btn--marigold" href={`${b}/contact#tamales`}>Pre-order tamales →</a>
       </div>
 
       <div class="tamale-toggle" id="tamaleToggle">
@@ -370,7 +371,7 @@ import Footer from '../components/Footer.astro';
         <h2>Feeding a crowd?</h2>
         <p class="cta-band__sub">Trays of tacos, pans of birria, party-sized horchata. We cater offices, weddings, graduations and team dinners across southwest Minnesota.</p>
       </div>
-      <a class="btn btn--marigold" href="/contact#catering">Plan an event →</a>
+      <a class="btn btn--marigold" href={`${b}/contact#catering`}>Plan an event →</a>
     </div>
   </section>
 
